@@ -1,0 +1,27 @@
+# ==========================================================
+# Agentic AI Assistant - Requirements
+# ==========================================================
+
+# Core LLM & Orchestration
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-groq>=0.2.0
+langgraph>=0.2.0
+
+# Groq (fast inference)
+groq>=0.9.0
+
+# Web Search (no API key needed)
+duckduckgo-search>=6.2.0
+
+# UI
+gradio>=4.40.0
+
+# MLflow Tracking
+mlflow>=2.14.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Utilities
+requests>=2.31.0

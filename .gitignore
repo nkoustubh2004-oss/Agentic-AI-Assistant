@@ -1,0 +1,7 @@
+.env
+mlflow.db
+__pycache__/
+*.pyc
+response.txt
+.env.*
+venv/
